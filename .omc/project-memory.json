@@ -1,0 +1,88 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1777955429442,
+  "projectRoot": "/Users/ian/workspace/turnover-mahair",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "aidlc-docs": {
+      "path": "aidlc-docs",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1777955429374,
+      "keyFiles": [
+        "aidlc-state.md",
+        "audit.md"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "aidlc-docs/aidlc-state.md",
+      "accessCount": 4,
+      "lastAccessed": 1777956215453,
+      "type": "file"
+    },
+    {
+      "path": "aidlc-docs/audit.md",
+      "accessCount": 3,
+      "lastAccessed": 1777956306368,
+      "type": "file"
+    },
+    {
+      "path": "aidlc-docs/inception/user-stories/personas.md",
+      "accessCount": 1,
+      "lastAccessed": 1777955853584,
+      "type": "file"
+    },
+    {
+      "path": "aidlc-docs/inception/user-stories/stories.md",
+      "accessCount": 1,
+      "lastAccessed": 1777955937431,
+      "type": "file"
+    },
+    {
+      "path": "aidlc-docs/inception/plans/story-generation-plan.md",
+      "accessCount": 1,
+      "lastAccessed": 1777955952138,
+      "type": "file"
+    },
+    {
+      "path": ".aidlc-rule-details/inception/workflow-planning.md",
+      "accessCount": 1,
+      "lastAccessed": 1777956166380,
+      "type": "file"
+    },
+    {
+      "path": "aidlc-docs/inception/plans/execution-plan.md",
+      "accessCount": 1,
+      "lastAccessed": 1777956208683,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
